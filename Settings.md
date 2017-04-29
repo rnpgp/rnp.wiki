@@ -50,6 +50,8 @@ The internal settings subsystem is a good candidate for replacement in the near 
 
 * "pass-fd"
 
+  Set to an integer string indicating a file descriptor to use for authentication. `NULL` if not applicable. Uses atoi() for decoding; an undefined file descriptor may be read if a non integer value is supplied.
+
 * "pubring"
 
   Set to the path to the public keyring when `lib/rnp.c:rnp_list_packets` is called.
