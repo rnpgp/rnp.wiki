@@ -16,6 +16,8 @@ The internal settings subsystem is a good candidate for replacement in the near 
 
 * "errs"
 
+  Redirects errors to stdout if set to "<stdout>". Other values are ignored. There is currently no corresponding set for this in any of the utilities.
+
 * "format"
 
 * "generated userid"
