@@ -60,6 +60,8 @@ The internal settings subsystem is a good candidate for replacement in the near 
 
 * "res"
 
+  The results stream. The results stream is set to the error stream if `NULL` or `"<stderr>"` or stdout if `"<stdout>"` otherwise it will be treated as a path and the file there opened for output.
+
 * "ssh keys"
 
   Set to `"1"` if SSH keys are to be used, `NULL` otherwise.
