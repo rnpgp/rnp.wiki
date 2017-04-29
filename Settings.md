@@ -1,5 +1,7 @@
 The internal settings subsystem is a good candidate for replacement in the near future. For the time being I'm documenting settings and their purposes here to aid development. I don't think all of them are used in the current version.
 
+Many of these could be replaced with a simple struct.
+
 ## Settings
 
 * "birthtime"
