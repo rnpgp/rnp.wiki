@@ -1,0 +1,73 @@
+The internal settings subsystem is a good candidate for replacement in the near future. For the time being I'm documenting settings and their purposes here to aid development. I don't think all of them are used in the current version.
+
+## Settings
+
+* "birthtime"
+
+* "cipher"
+
+* "coredumps"
+
+  Whether or not coredumps are allowed. If not allowed an effort will be made to disable them in `lib/rnp.c:set_core_dumps`.
+
+* "duration"
+
+* "errs"
+
+* "format"
+
+* "generated userid"
+
+* "hash"
+
+* "homedir"
+
+  The path to the key home directory. The role of this value is currently very vague and is undergoing cleanup.
+
+* "initialised"
+
+  Set to a ctime() string documenting the time that the rnp context was initialised.
+
+* "need seckey"
+
+  Whether or not a secret key is needed to perform duties. This is used to determine whether or not to load secret keyrings in the `lib/rnp.c:load_keys_*` functions.
+
+* "need userid"
+
+  Whether or not a user ID is needed to perform duties. This causes errors to be raised in the `lib/rnp.c:load_keys_*` functions if a user ID cannot be loaded but is required.
+
+* "numtries"
+
+  The number of passphrase attempts to permit stored as a numerical string or the special value `"unlimited"`. If the value is negative `MAX_PASSPHRASE_ATTEMPTS` will be permitted, defined in `lib/rnp.c`. atoi() is used for string/integer conversion; garbage will return an undefined number of attempts.
+
+* "max mem alloc"
+
+* "outs"
+
+* "pass-fd"
+
+* "pubring"
+
+  Set to the path to the public keyring when `lib/rnp.c:rnp_list_packets` is called.
+
+* "res"
+
+* "ssh keys"
+
+  Set to `"1"` if SSH keys are to be used, `NULL` otherwise.
+
+* "sshkeyfile"
+
+  Used in `lib/rnp.c:readsshkeys` to get a path to an SSH public key to read. Set with the --sshkeyfile option in the rnp and rnpkeys utilities.
+
+* "sshpubfile"
+
+  Set to the path of the SSH public key in `lib/rnp.c:readsshkeys` if a secret key is loaded too. This value doesn't appear to be directly read anywhere else in rnp.
+
+* "sshsecfile"
+
+  Set to the path of the SSH private key in `lib/rnp.c:readsshkeys` if a secret key is loaded. This value doesn't appear to be directly read anywhere else in rnp.
+
+* "subkey sigs"
+
+* "userid"
