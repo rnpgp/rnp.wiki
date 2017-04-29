@@ -48,6 +48,8 @@ The internal settings subsystem is a good candidate for replacement in the near 
 
 * "max mem alloc"
 
+  An integer string indicating the maximum amount of memory allowed to be allocated in bytes. This is only ever referenced in the `lib/rnp.c:stdin_to_mem` function.
+
 * "outs"
 
   The output stream. If `NULL` will use stdout, if `"<stderr>"` will use stderr. All other values are ignored.
