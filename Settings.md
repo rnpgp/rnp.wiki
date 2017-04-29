@@ -6,7 +6,7 @@ The internal settings subsystem is a good candidate for replacement in the near 
 
 * "cipher"
 
-Set to the name of the cipher to use by the rnp and rnpkeys utilities. This is translated by `lib/misc.c:pgp_str_to_cipher` to a `pgp_symm_alg_t` symbol used to select a cipher when performing encipherment.
+  Set to the name of the cipher to use by the rnp and rnpkeys utilities. This is translated by `lib/misc.c:pgp_str_to_cipher` to a `pgp_symm_alg_t` symbol used to select a cipher when performing encipherment.
 
 * "coredumps"
 
