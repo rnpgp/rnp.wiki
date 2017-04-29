@@ -20,6 +20,8 @@ The internal settings subsystem is a good candidate for replacement in the near 
 
 * "hash"
 
+  Set to the name of the hash function to use by the rnp and rnpkeys utilities. This is translated by `lib/misc.c:pgp_str_to_hash_alg` to a `pgp_hash_alg_t` symbol used to select a hash function.
+
 * "homedir"
 
   The path to the key home directory. The role of this value is currently very vague and is undergoing cleanup.
